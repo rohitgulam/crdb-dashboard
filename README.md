@@ -6,7 +6,6 @@
 
 # Tech Stack 
 
-[Add the main technologies you used to build this project]
 
 **Example:**
 
